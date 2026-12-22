@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon variance analysis in Power BI | Stuart Welch</title>
+<meta name="description" content="A four-page Power BI dashboard and matching Excel model: actual results against guidance and prior year, by segment and cost line.">
+<link rel="canonical" href="https://stuartwelch.github.io/projects/amazon-variance.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amazon variance analysis in Power BI | Stuart Welch">
+<meta property="og:description" content="A four-page Power BI dashboard and matching Excel model: actual results against guidance and prior year, by segment and cost line.">
+<meta property="og:url" content="https://stuartwelch.github.io/projects/amazon-variance.html">
+<meta property="og:image" content="https://stuartwelch.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d3339">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap"><a class="name" href="../index.html">Stuart Welch</a><nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../index.html#education">Education</a><a href="../index.html#resume">Résumé</a><a href="../index.html#contact">Contact</a></nav></div></header>
+<main id="main">
+<section class="phead"><div class="wrap"><a href="../index.html#projects">All projects</a><h1>Amazon variance analysis in Power BI</h1><p>A four-page Power BI dashboard and matching Excel model: actual results against guidance and prior year, by segment and cost line.</p><div class="acts"><a class="btn main" href="#files">Get the files</a><a class="btn" href="https://github.com/stuartwelch/amazon-variance-dashboard">View on GitHub</a></div></div></section>
+<section class="sec"><div class="wrap"><h2>The answer</h2><p class="ans">Over the last four reported quarters, operating income grew 37.0% to $104.4B on 15.4% sales growth. AWS earned 58% of it on 20% of sales. Technology and infrastructure was the only cost line that grew faster than sales, running $8.5B over the prior-year ratio.</p></div></section>
+<section class="sec wash"><div class="wrap two"><div><h2>Method</h2><dl><div><dt>Actual vs. guidance</dt><dd>Each quarter is scored against the range Amazon published one quarter ahead. Amazon does not publish its internal budget, so guidance is the closest public target.</dd></div><div><dt>Growth and margin</dt><dd>For each segment, the sales change at the prior-year margin is separated from the margin change on actual sales.</dd></div><div><dt>Flexed cost</dt><dd>The prior-year cost ratio is applied to actual sales, so a cost is judged after allowing for growth.</dd></div><div><dt>Tools</dt><dd>Power BI with DAX measures and a quarter filter, and an Excel model with live formulas that reaches the same figures.</dd></div></dl></div><div><h2>Findings</h2><dl><div><dt>Against guidance</dt><dd>Operating income finished above the top of the range in 3 of 4 quarters, and inside it in the other.</dd></div><div><dt>What drove it</dt><dd>AWS sales growth added $14.0B, the largest single driver. A better North America margin added $7.0B.</dd></div><div><dt>Without special charges</dt><dd>Growth was 32.7% after adding back the charges Amazon disclosed: $2.4B in Q4 2025 and $4.3B in Q3 2025.</dd></div></dl></div></div></section>
+<section class="sec"><div class="wrap"><h2>Inside the dashboard</h2><div class="gal"><figure><a href="../assets/img/AMZN_Variance_summary.webp"><img src="../assets/img/AMZN_Variance_summary.webp" width="1366" height="762" loading="lazy" alt="Screenshot: Executive summary: actual vs. prior year"></a><figcaption>Executive summary: actual vs. prior year</figcaption></figure>
+<figure><a href="../assets/img/AMZN_Variance_guidance.webp"><img src="../assets/img/AMZN_Variance_guidance.webp" width="1366" height="762" loading="lazy" alt="Screenshot: Actual vs. guidance"></a><figcaption>Actual vs. guidance</figcaption></figure>
+<figure><a href="../assets/img/AMZN_Variance_drivers.webp"><img src="../assets/img/AMZN_Variance_drivers.webp" width="1366" height="762" loading="lazy" alt="Screenshot: What moved operating income"></a><figcaption>What moved operating income</figcaption></figure>
+<figure><a href="../assets/img/AMZN_Variance_costs.webp"><img src="../assets/img/AMZN_Variance_costs.webp" width="1366" height="762" loading="lazy" alt="Screenshot: Cost efficiency against flexed cost"></a><figcaption>Cost efficiency against flexed cost</figcaption></figure>
+</div></div></section>
+<section class="sec wash"><div class="wrap"><h2>Limits to keep in mind</h2><ul class="lim"><li>Guidance is a public range, not an internal budget, and companies often set it cautiously.</li><li>The growth and margin split and the flexed cost are calculations from reported figures. Amazon does not report them.</li><li>Prime Day fell mostly in Q2 in 2026 and entirely in Q3 in 2025, which shifts growth between those two quarters.</li><li>Special charges cover only the items Amazon named in its releases.</li></ul></div></section>
+<section class="sec" id="files"><div class="wrap"><h2>Downloads and documentation</h2><div class="tw"><table><thead><tr><th>Contents</th><th>File</th></tr></thead><tbody><tr><td>Power BI dashboard (opens in the free Power BI Desktop)</td><td><a href="https://github.com/stuartwelch/amazon-variance-dashboard/raw/main/dashboard/Amazon_Variance_Dashboard.pbix">Download Amazon_Variance_Dashboard.pbix</a></td></tr><tr><td>Excel model with live formulas</td><td><a href="https://github.com/stuartwelch/amazon-variance-dashboard/raw/main/dashboard/Amazon_Variance_Analysis_Model.xlsx">Download Amazon_Variance_Analysis_Model.xlsx</a></td></tr></tbody></table></div><div class="links"><a href="https://github.com/stuartwelch/amazon-variance-dashboard">Repository and README</a><a href="https://github.com/stuartwelch/amazon-variance-dashboard/blob/main/METHODOLOGY.md">Methodology</a><a href="https://github.com/stuartwelch/amazon-variance-dashboard/blob/main/DATA_SOURCES.md">Data sources</a><a href="https://github.com/stuartwelch/amazon-variance-dashboard/blob/main/VERIFICATION.md">Verification</a></div><p>Next project: <a href="amazon.html">Amazon: a strong business at a full price</a></p></div></section>
+</main>
+<footer><div class="wrap"><p>Stuart Welch, Southern Pines, North Carolina. <a href="https://www.linkedin.com/in/stuartwwelch/">LinkedIn</a>, <a href="https://github.com/stuartwelch">GitHub</a></p><p>Valuations are educational, use public information and are dated. They are not investment advice.</p></div></footer>
+</body>
+</html>
