@@ -5,6 +5,7 @@ Source for [stuartwelch.github.io](https://stuartwelch.github.io/).
 | Project | Repository |
 |---|---|
 | [Amazon variance analysis in Power BI](https://stuartwelch.github.io/projects/amazon-variance.html) | [amazon-variance-dashboard](https://github.com/stuartwelch/amazon-variance-dashboard) |
+| [Eight financial analyst models in Excel](https://stuartwelch.github.io/projects/analyst-models.html) | [financial-analyst-models](https://github.com/stuartwelch/financial-analyst-models) |
 | [Amazon: a strong business at a full price](https://stuartwelch.github.io/projects/amazon.html) | [amazon-equity-valuation](https://github.com/stuartwelch/amazon-equity-valuation) |
 | [Wells Fargo: valuing a bank on its returns](https://stuartwelch.github.io/projects/wells-fargo.html) | [wells-fargo-bank-valuation](https://github.com/stuartwelch/wells-fargo-bank-valuation) |
 | [Coca-Cola: cash flow and dividends, cross-checked](https://stuartwelch.github.io/projects/coca-cola.html) | [coca-cola-valuation](https://github.com/stuartwelch/coca-cola-valuation) |
