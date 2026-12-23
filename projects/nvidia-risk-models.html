@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six risk and forecasting models on Nvidia | Stuart Welch</title>
+<meta name="description" content="Volatility, value at risk, option pricing, Monte Carlo, regression and a revenue forecast in Excel, all as of Dec 22, 2026.">
+<link rel="canonical" href="https://stuartwelch.github.io/projects/nvidia-risk-models.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Six risk and forecasting models on Nvidia | Stuart Welch">
+<meta property="og:description" content="Volatility, value at risk, option pricing, Monte Carlo, regression and a revenue forecast in Excel, all as of Dec 22, 2026.">
+<meta property="og:url" content="https://stuartwelch.github.io/projects/nvidia-risk-models.html">
+<meta property="og:image" content="https://stuartwelch.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d3339">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap"><a class="name" href="../index.html">Stuart Welch</a><nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../index.html#education">Education</a><a href="../index.html#resume">Résumé</a><a href="../index.html#contact">Contact</a></nav></div></header>
+<main id="main">
+<section class="phead"><div class="wrap"><a href="../index.html#projects">All projects</a><h1>Six risk and forecasting models on Nvidia</h1><p>Volatility, value at risk, option pricing, Monte Carlo, regression and a revenue forecast in Excel, all as of Dec 22, 2026.</p><div class="acts"><a class="btn main" href="#files">Get the workbooks</a></div></div></section>
+<section class="sec"><div class="wrap"><h2>What they found</h2><p class="ans">Nvidia fell 25.5% in November 2026, and the market explains little of it. Risk measures built on calmer history were too low: losses beat the one-day value at risk on 8 of 250 days, when 2 or 3 is normal.</p></div></section>
+<section class="sec wash"><div class="wrap two"><div><h2>Risk and options</h2><dl><div><dt>Volatility</dt><dd>GARCH expects 59.6% a year over 19 trading days, 15% above what options imply on the same day count.</dd></div><div><dt>Market risk</dt><dd>On an illustrative $100,000 position, the one-day 99% loss is $7,818 by the historical method and $14,472 by the method that weights recent days more.</dd></div><div><dt>Option pricing</dt><dd>A one-month $135 call is worth $9.18 in the model against an $8.00 market price, short of the 20% gap needed to call it a buy.</dd></div></dl></div><div><h2>Forecasts and drivers</h2><dl><div><dt>Monte Carlo</dt><dd>28% of 2,000 simulated paths end at or above the $240.71 DCF value within three years. The median path ends at $140.</dd></div><div><dt>Regression</dt><dd>The S&amp;P 500 and the 10-year yield explain a 1.6% drop in November. The rest was specific to Nvidia.</dd></div><div><dt>Revenue</dt><dd>An ARIMA model expects $130.2B next quarter, about 8% above guidance scaled to a normal 13-week quarter. Its one-step error was 27% smaller than a no-change forecast on held-out quarters.</dd></div></dl></div></div></section>
+<section class="sec"><div class="wrap"><h2>Inside the workbooks</h2><div class="gal"><figure><a href="../assets/img/NVDA_Volatility_Forecast_Decision.webp"><img src="../assets/img/NVDA_Volatility_Forecast_Decision.webp" width="1400" height="1206" loading="lazy" alt="Screenshot: Volatility forecast, Decision tab"></a><figcaption>Volatility forecast, Decision tab</figcaption></figure>
+<figure><a href="../assets/img/NVDA_Market_Risk_Decision.webp"><img src="../assets/img/NVDA_Market_Risk_Decision.webp" width="1400" height="1206" loading="lazy" alt="Screenshot: Market risk, Decision tab"></a><figcaption>Market risk, Decision tab</figcaption></figure>
+<figure><a href="../assets/img/NVDA_Option_Pricing_Decision.webp"><img src="../assets/img/NVDA_Option_Pricing_Decision.webp" width="1400" height="1206" loading="lazy" alt="Screenshot: Option pricing, Decision tab"></a><figcaption>Option pricing, Decision tab</figcaption></figure></div></div></section>
+<section class="sec wash"><div class="wrap"><h2>Limits to keep in mind</h2><ul class="lim"><li>The $100,000 position and $10,000 loss limit are illustrative, not a real account.</li><li>The volatility edge depends on November and December staying in the data. On calmer data the option is worth less than its price.</li><li>The simulation assumes steady volatility and no jumps, so real extreme losses are more likely than it shows.</li><li>Values are dated Dec 22, 2026. Prices have moved since.</li></ul></div></section>
+<section class="sec"><div class="wrap"><h2>How they were checked</h2><p>Results, scenarios and sensitivity grids were recomputed in Python and matched. Each workbook logs its sources and explains every warning.</p></div></section>
+<section class="sec wash" id="files"><div class="wrap"><h2>Downloads</h2><div class="tw"><table><thead><tr><th>Contents</th><th>Excel file</th></tr></thead><tbody><tr><td>Volatility forecast (GARCH)</td><td><a href="../assets/files/NVDA_Volatility_Forecast.xlsx">Download NVDA_Volatility_Forecast.xlsx</a></td></tr><tr><td>Market risk (value at risk)</td><td><a href="../assets/files/NVDA_Market_Risk.xlsx">Download NVDA_Market_Risk.xlsx</a></td></tr><tr><td>Option pricing</td><td><a href="../assets/files/NVDA_Option_Pricing.xlsx">Download NVDA_Option_Pricing.xlsx</a></td></tr><tr><td>Monte Carlo simulation</td><td><a href="../assets/files/NVDA_Monte_Carlo_Simulation.xlsx">Download NVDA_Monte_Carlo_Simulation.xlsx</a></td></tr><tr><td>Regression</td><td><a href="../assets/files/NVDA_Regression.xlsx">Download NVDA_Regression.xlsx</a></td></tr><tr><td>Quarterly revenue forecast (ARIMA)</td><td><a href="../assets/files/NVDA_Revenue_Time_Series_Forecast.xlsx">Download NVDA_Revenue_Time_Series_Forecast.xlsx</a></td></tr></tbody></table></div><p>Next project: <a href="technology-dcf.html">Alphabet, Nvidia and Take-Two DCFs</a></p></div></section>
+</main>
+<footer><div class="wrap"><p>Stuart Welch, Southern Pines, North Carolina. <a href="https://www.linkedin.com/in/stuartwwelch/">LinkedIn</a>, <a href="https://github.com/stuartwelch">GitHub</a></p><p>Valuations are educational, use public information and are dated. They are not investment advice.</p></div></footer>
+</body>
+</html>

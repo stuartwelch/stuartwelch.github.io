@@ -6,6 +6,7 @@ Source for [stuartwelch.github.io](https://stuartwelch.github.io/).
 |---|---|
 | [Amazon forecast and Take-Two buyout: two real-company models](https://stuartwelch.github.io/projects/three-statement-lbo.html) | [amazon-three-statement-take-two-lbo](https://github.com/stuartwelch/amazon-three-statement-take-two-lbo) |
 | [Amazon variance analysis in Power BI](https://stuartwelch.github.io/projects/amazon-variance.html) | [amazon-variance-dashboard](https://github.com/stuartwelch/amazon-variance-dashboard) |
+| [Six risk and forecasting models on Nvidia](https://stuartwelch.github.io/projects/nvidia-risk-models.html) | Workbooks in `assets/files` |
 | [Eight financial analyst models in Excel](https://stuartwelch.github.io/projects/analyst-models.html) | [financial-analyst-models](https://github.com/stuartwelch/financial-analyst-models) |
 | [Amazon: a strong business at a full price](https://stuartwelch.github.io/projects/amazon.html) | [amazon-equity-valuation](https://github.com/stuartwelch/amazon-equity-valuation) |
 | [Wells Fargo: valuing a bank on its returns](https://stuartwelch.github.io/projects/wells-fargo.html) | [wells-fargo-bank-valuation](https://github.com/stuartwelch/wells-fargo-bank-valuation) |
